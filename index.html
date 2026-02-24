@@ -7,7 +7,35 @@
     <title>elmenytura</title>
   </head>
   <body>
-    <div id="app"></div>
+    <form action="" id="tourForm">
+      <label for="name">Adja meg a nevét</label><br>
+      <input type="text" id="name"><br>
+      <label for="tipus">Adja meg az esemény típusát</label><br>
+      <select name="Tipus" id="tipus"></select><br>
+      <label for="db">Adja meg a darabszámot</label><br>
+      <input type="number" id="db"><br>
+      <input type="submit" value="Rendelés">
+    </form>
+
+    <table id="eventTable">
+    <thead id="tableHeader">
+      <tr>
+        <th>Név</th>
+        <th>Esemény neve (jegyek száma)</th>
+        <th>Ár</th>
+      </tr>
+    </thead>
+    <tbody id="tableBody">
+
+    </tbody>
+    <tfoot id="tableFooter">
+      <tr>
+        <th>Végösszeg</th>
+        <th></th>
+        <th id="totalPrice"></th>
+      </tr>
+    </tfoot>
+  </table>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
